@@ -15,7 +15,7 @@ Zero-cost, reproducible Proof of Concept demonstrating automated **Data Quality 
 
 ## 3. Quick Run (Local Python)
 
-> **Data Quality Scope:** While the overall DAMA-DMBOK framework covers 6 quality dimensions, this PoC validates the 3 priority dimensions in code (**Completeness, Validity, and Consistency**) and addresses **Uniqueness** through the MDM engine.
+> **Data Quality Scope:** Implements all **6 DAMA-DMBOK quality dimensions** in code (Completeness, Validity, Consistency, Accuracy, Timeliness, and Uniqueness), Zero Trust PII masking across all outputs (Golden Record, XREF, Quarantine, and Gray Zone), and blocks auto-merge on conflicting document IDs.
 
 ```bash
 cd en/03-centralized-data-governance/poc-mdm-quality

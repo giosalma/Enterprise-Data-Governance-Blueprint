@@ -19,7 +19,7 @@ Esta Prueba de Concepto implementa de forma reproducible y sin costo alguno (**$
 ### Modo 2: Ejecución Local en Python (VS Code / Google Colab)
 Ejecuta el pipeline completo (incluyendo emparejamiento probabilístico *fuzzy* y bandeja de Zona Gris):
 
-> **Alcance de Calidad de Datos:** El marco DAMA-DMBOK contempla 6 dimensiones de calidad; esta PoC valida en código las 3 dimensiones prioritarias (**Completitud, Validez y Consistencia**) y cubre **Unicidad** mediante el motor MDM.
+> **Alcance de Calidad de Datos:** Implementa en código las **6 dimensiones de calidad DAMA-DMBOK** (Completitud, Validez, Consistencia, Exactitud, Oportunidad y Unicidad), enmascaramiento PII Zero Trust en todas las salidas (Golden Record, XREF, Cuarentena y Zona Gris) y bloqueo de fusión automática ante documentos distintos.
 
 ```bash
 cd es/03-gobierno-datos-centralizado/poc-calidad-mdm
