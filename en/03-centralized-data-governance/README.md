@@ -19,12 +19,11 @@ This directory mirrors 1-to-1 the **three core blocks** in the reference archite
 
 ### Agnostic Reference Architecture (DAMA-DMBOK2 & MDM)
 
-<img src="./assets/mdm-agnostic-architecture.svg" alt="Agnostic Reference Architecture — Data Quality and MDM">
+<img src="./assets/mdm_agnostic_architecture.svg" alt="Agnostic Reference Architecture — Data Quality and MDM">
 
 ### Reference Cloud Implementation (Google Cloud Platform)
 
-<img src="./assets/gcp-solution-architecture.svg" alt="GCP Solution Architecture — Data Quality and MDM">
-
+<img src="./assets/gcp_solution_architecture.svg" alt="GCP Solution Architecture — Data Quality and MDM">
 
 | Capability | Google Cloud (Primary Solution) | Azure Equivalent | AWS Equivalent |
 | :--- | :--- | :--- | :--- |
