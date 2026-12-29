@@ -15,18 +15,17 @@ Las organizaciones modernas enfrentan arquitecturas fragmentadas, silos transacc
 | Capa | Módulo | Estado |
 | :--- | :--- | :--- |
 | **00. Transversal** | [Marco de Gobierno Corporativo (Políticas, Comités, RACI y Zero Trust)](./00-marco-gobierno-corporativo/README.md) | ✅ Publicado |
-| **01. Capa 1** | [Sistemas Core y Contratos de Datos (Silos Originales e Interoperabilidad)](./01-sistemas-core-y-contratos-datos/) | ⏳ Próximo |
-| **02. Capa 2** | [Integración y Procesamiento de Datos (Data Fabric)](./02-integracion-data-fabric/) | ⏳ Próximo |
+| **01. Capa 1** | Sistemas Core y Contratos de Datos (Silos Originales e Interoperabilidad) | ⏳ Próximo |
+| **02. Capa 2** | Integración y Procesamiento de Datos (Data Fabric) | ⏳ Próximo |
 | **03. Capa 3** | [Gobierno de Datos Centralizado (DAMA-DMBOK)](./03-gobierno-datos-centralizado/README.md) | ✅ MDM, Calidad y PoC / ⏳ Catálogo y Linaje |
-| └─ **3.1** | [Catálogo de Datos y Linaje](./03-gobierno-datos-centralizado/01-catalogo-y-linaje/) | ⏳ Próximo |
-| └─ **3.2** | [Repositorio de Datos Maestros — MDM](./03-gobierno-datos-centralizado/02-mdm-datos-maestros/README.md) | ✅ Publicado |
+| └─ **3.1** | Catálogo de Datos y Linaje | ⏳ Próximo |
+| └─ **3.2** | [Repositorio de Datos Maestros – MDM](./03-gobierno-datos-centralizado/02-mdm-datos-maestros/README.md) | ✅ Publicado |
 | └─ **3.3** | [Motor de Calidad y Limpieza de Datos](./03-gobierno-datos-centralizado/03-calidad-y-limpieza/README.md) | ✅ Publicado |
 | └─ **PoC** | [PoC Ejecutable Calidad + MDM (Python + BigQuery Sandbox)](./03-gobierno-datos-centralizado/poc-calidad-mdm/README_POC.md) | ✅ Publicado |
-| **04. Capa 4** | [Consumo Analítico, IA y Reportes Regulatorios (Azure)](./04-consumo-analitico-y-regulatorio/) | ⏳ Próximo |
+| **04. Capa 4** | Consumo Analítico, IA y Reportes Regulatorios (Azure) | ⏳ Próximo |
 
-## 4. Portafolio de Arquitectura y Gobierno
+## 4. Portafolio Relacionado
 
-| Repositorio | Enfoque Estratégico | Estándares y Tecnologías |
-| :--- | :--- | :--- |
-| **[Enterprise-Data-Governance-Blueprint](https://github.com/giosalma/Enterprise-Data-Governance-Blueprint)** | Portafolio ejecutivo de Gobierno de Datos, Arquitectura de Referencia (Data Fabric + MDM + Calidad + Analítica/IA), Marco Operativo, Matriz RACI, Políticas Zero Trust y KPIs de impacto. | DAMA-DMBOK, TOGAF 10, MDM, Data Quality, GCP, Azure |
-| **[Enterprise-GenAI-Gateway](https://github.com/giosalma/Enterprise-GenAI-Gateway)** | Arquitectura base en Python para gobernar e integrar datos corporativos con modelos de lenguaje (LLMs) bajo controles de seguridad, cumplimiento y escalabilidad. | Python, GenAI, APIs, MLOps, Data Governance |
+Explora el portafolio completo y otros casos de estudio publicados en el índice principal:
+
+⬅ [Volver al Índice del Portafolio](https://github.com/giosalma/giosalma/blob/main/es/README.md)

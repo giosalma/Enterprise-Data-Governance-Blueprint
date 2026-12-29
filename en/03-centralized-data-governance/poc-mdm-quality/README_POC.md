@@ -1,6 +1,6 @@
 # Executable PoC: Data Quality & Master Data Management ($0 USD)
 
-[⬅️ Back to Layer 3](../README.md) | [🇪🇸 Ver en Español](../../../es/03-gobierno-datos-centralizado/poc-mdm-quality/README_POC.md)
+[⬅️ Back to Layer 3](../README.md) | [🇪🇸 Ver en Español](../../../es/03-gobierno-datos-centralizado/poc-calidad-mdm/README_POC.md)
 
 ## 1. Objective
 
@@ -15,7 +15,10 @@ Zero-cost, reproducible Proof of Concept demonstrating automated **Data Quality 
 
 ## 3. Quick Run (Local Python)
 
+> **Data Quality Scope:** While the overall DAMA-DMBOK framework covers 6 quality dimensions, this PoC validates the 3 priority dimensions in code (**Completeness, Validity, and Consistency**) and addresses **Uniqueness** through the MDM engine.
+
 ```bash
+cd en/03-centralized-data-governance/poc-mdm-quality
 pip install -r requirements.txt
 python src/run_mdm_pipeline.py
 ```

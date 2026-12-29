@@ -15,18 +15,17 @@ Modern enterprises struggle with fragmented architectures, transactional silos, 
 | Layer | Module | Status |
 | :--- | :--- | :--- |
 | **00. Cross-Cutting** | [Corporate Governance Framework (Policies, Councils, RACI & Zero Trust)](./00-corporate-governance-framework/README.md) | ✅ Published |
-| **01. Layer 1** | [Core Systems & Data Contracts (Original Silos & Interoperability)](./01-core-systems-data-contracts/) | ⏳ Planned |
-| **02. Layer 2** | [Integration & Data Processing (Data Fabric)](./02-integration-data-fabric/) | ⏳ Planned |
+| **01. Layer 1** | Core Systems & Data Contracts (Original Silos & Interoperability) | ⏳ Planned |
+| **02. Layer 2** | Integration & Data Processing (Data Fabric) | ⏳ Planned |
 | **03. Layer 3** | [Centralized Data Governance (DAMA-DMBOK)](./03-centralized-data-governance/README.md) | ✅ MDM, Quality & PoC / ⏳ Catalog & Lineage |
-| └─ **3.1** | [Data Catalog & Lineage](./03-centralized-data-governance/01-data-catalog-lineage/) | ⏳ Planned |
+| └─ **3.1** | Data Catalog & Lineage | ⏳ Planned |
 | └─ **3.2** | [Master Data Management (MDM) Repository](./03-centralized-data-governance/02-master-data-management/README.md) | ✅ Published |
 | └─ **3.3** | [Data Quality & Cleansing Engine](./03-centralized-data-governance/03-data-quality-cleansing/README.md) | ✅ Published |
 | └─ **PoC** | [Executable Quality + MDM PoC (Python + BigQuery Sandbox)](./03-centralized-data-governance/poc-mdm-quality/README_POC.md) | ✅ Published |
-| **04. Layer 4** | [Analytics, AI & Regulatory Consumption (Azure)](./04-analytics-ai-regulatory-consumption/) | ⏳ Planned |
+| **04. Layer 4** | Analytics, AI & Regulatory Consumption (Azure) | ⏳ Planned |
 
-## 4. Architecture & Governance Portfolio
+## 4. Related Portfolio
 
-| Repository | Strategic Focus | Standards & Technologies |
-| :--- | :--- | :--- |
-| **[Enterprise-Data-Governance-Blueprint](https://github.com/giosalma/Enterprise-Data-Governance-Blueprint)** | Executive Data Governance portfolio, Reference Architecture (Data Fabric + MDM + Quality + Analytics/AI), Operating Model, RACI Matrix, Zero Trust policies, and impact KPIs. | DAMA-DMBOK, TOGAF 10, MDM, Data Quality, GCP, Azure |
-| **[Enterprise-GenAI-Gateway](https://github.com/giosalma/Enterprise-GenAI-Gateway)** | Python-based enterprise architecture to govern and integrate corporate data with Large Language Models (LLMs) under security, compliance, and scalability controls. | Python, GenAI, APIs, MLOps, Data Governance |
+Explore the full portfolio and other published case studies in the main index:
+
+⬅ [Back to Portfolio Index](https://github.com/giosalma/giosalma/blob/main/en/README.md)

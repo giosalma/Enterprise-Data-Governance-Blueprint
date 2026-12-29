@@ -19,8 +19,10 @@ Esta Prueba de Concepto implementa de forma reproducible y sin costo alguno (**$
 ### Modo 2: Ejecución Local en Python (VS Code / Google Colab)
 Ejecuta el pipeline completo (incluyendo emparejamiento probabilístico *fuzzy* y bandeja de Zona Gris):
 
+> **Alcance de Calidad de Datos:** El marco DAMA-DMBOK contempla 6 dimensiones de calidad; esta PoC valida en código las 3 dimensiones prioritarias (**Completitud, Validez y Consistencia**) y cubre **Unicidad** mediante el motor MDM.
+
 ```bash
-cd 02-calidad-y-mdm/poc-calidad-mdm
+cd es/03-gobierno-datos-centralizado/poc-calidad-mdm
 pip install -r requirements.txt
 python src/run_mdm_pipeline.py
 ```
