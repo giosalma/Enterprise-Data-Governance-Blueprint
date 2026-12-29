@@ -1,6 +1,6 @@
 # Executable PoC: Data Quality & Master Data Management ($0 USD)
 
-[⬅️ Back to Layer 3](../README.md) | [🇪🇸 Ver en Español](../../../es/03-gobierno-datos-centralizado/poc-calidad-mdm/README_POC.md)
+[⬅️ Back to Layer 3](../README.md) | [🇪🇸 Ver en Español](../../../es/03-gobierno-datos-centralizado/poc-mdm-quality/README_POC.md)
 
 ## 1. Objective
 

@@ -13,11 +13,11 @@ Consolidates duplicate customer records across Core, CRM, and legacy systems int
 3. **Survivorship & Merge:** Source-trust precedence (Core > CRM > Legacy) and recency rules.
 4. **Cross-Reference Table (XREF):** Full lineage mapping every `golden_id` back to each `source_system` and `source_id`.
 
-## 3. Executable PoC Artifacts (`../poc-calidad-mdm`)
+## 3. Executable PoC Artifacts (`../poc-mdm-quality`)
 
 | Artifact | Path | MDM Role |
 | :--- | :--- | :--- |
-| **Python MDM Pipeline** | [`run_mdm_pipeline.py`](../poc-calidad-mdm/src/run_mdm_pipeline.py) | Standardization, Match/Merge, survivorship, and XREF generation |
-| **BigQuery SQL** | [`bigquery_mdm_sql.sql`](../poc-calidad-mdm/src/bigquery_mdm_sql.sql) | Bronze/Silver/Gold and XREF SQL transformations in BigQuery Sandbox |
-| **Golden Record** | [`gold_clientes_golden_record.csv`](../poc-calidad-mdm/outputs/gold_clientes_golden_record.csv) | Consolidated single customer master records |
-| **XREF Table** | [`gold_clientes_xref.csv`](../poc-calidad-mdm/outputs/gold_clientes_xref.csv) | 1-to-N traceability to source systems |
+| **Python MDM Pipeline** | [`run_mdm_pipeline.py`](../poc-mdm-quality/src/run_mdm_pipeline.py) | Standardization, Match/Merge, survivorship, and XREF generation |
+| **BigQuery SQL** | [`bigquery_mdm_sql.sql`](../poc-mdm-quality/src/bigquery_mdm_sql.sql) | Bronze/Silver/Gold and XREF SQL transformations in BigQuery Sandbox |
+| **Golden Record** | [`gold_clientes_golden_record.csv`](../poc-mdm-quality/outputs/gold_clientes_golden_record.csv) | Consolidated single customer master records |
+| **XREF Table** | [`gold_clientes_xref.csv`](../poc-mdm-quality/outputs/gold_clientes_xref.csv) | 1-to-N traceability to source systems |

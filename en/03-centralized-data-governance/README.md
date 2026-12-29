@@ -13,7 +13,7 @@ This directory mirrors 1-to-1 the **three core blocks** in the reference archite
 | **3.1 Data Catalog & Lineage** | [`01-data-catalog-lineage/`](./01-data-catalog-lineage/) | ⏳ Planned |
 | **3.2 Master Data Management (MDM) Repository** | [`02-master-data-management/`](./02-master-data-management/README.md) | ✅ Published |
 | **3.3 Data Quality & Cleansing Engine** | [`03-data-quality-cleansing/`](./03-data-quality-cleansing/README.md) | ✅ Published |
-| **Executable Integrated PoC ($0 USD)** | [`poc-calidad-mdm/`](./poc-calidad-mdm/README_POC.md) | ✅ Published |
+| **Executable Integrated PoC ($0 USD)** | [`poc-mdm-quality/`](./poc-mdm-quality/README_POC.md) | ✅ Published |
 
 ## 2. Agnostic 6-Plane Architecture & GCP Solution Blueprint
 

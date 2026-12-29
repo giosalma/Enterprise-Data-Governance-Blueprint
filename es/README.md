@@ -28,5 +28,5 @@ Las organizaciones modernas enfrentan arquitecturas fragmentadas, silos transacc
 
 | Repositorio | Enfoque Estratégico | Estándares y Tecnologías |
 | :--- | :--- | :--- |
-| **[Propuesta-Gobierno-Datos](https://github.com/giosalma/Propuesta-Gobierno-Datos)** | Portafolio ejecutivo de Gobierno de Datos, Arquitectura de Referencia (Data Fabric + MDM + Calidad + Analítica/IA), Marco Operativo, Matriz RACI, Políticas Zero Trust y KPIs de impacto. | DAMA-DMBOK, TOGAF 10, MDM, Data Quality, GCP, Azure |
+| **[Enterprise-Data-Governance-Blueprint](https://github.com/giosalma/Enterprise-Data-Governance-Blueprint)** | Portafolio ejecutivo de Gobierno de Datos, Arquitectura de Referencia (Data Fabric + MDM + Calidad + Analítica/IA), Marco Operativo, Matriz RACI, Políticas Zero Trust y KPIs de impacto. | DAMA-DMBOK, TOGAF 10, MDM, Data Quality, GCP, Azure |
 | **[Enterprise-GenAI-Gateway](https://github.com/giosalma/Enterprise-GenAI-Gateway)** | Arquitectura base en Python para gobernar e integrar datos corporativos con modelos de lenguaje (LLMs) bajo controles de seguridad, cumplimiento y escalabilidad. | Python, GenAI, APIs, MLOps, Data Governance |
