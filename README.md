@@ -10,7 +10,7 @@
 
 ## Repository Purpose
 
-This repository presents a white-label reference architecture combining **TOGAF 10** and **DAMA-DMBOK2** to transform transactional silos into governed, trusted data assets ready for Advanced Analytics and Corporate AI. The structure is organized **1-to-1 with the 4-layer model** and is available in **English (`en/`)** and **Spanish (`es/`)**, with full sub-layer parity in progress.
+This repository presents a white-label reference architecture combining **TOGAF 10** and **DAMA-DMBOK2** to transform transactional silos into governed, trusted data assets ready for Advanced Analytics and Corporate AI. The structure is organized **1-to-1 with the 4-layer model** and is available in **English (`en/`)** and **Spanish (`es/`)**, with full parity across all published layers.
 
 ## Architecture Roadmap
 

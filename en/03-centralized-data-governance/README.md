@@ -17,7 +17,14 @@ This directory mirrors 1-to-1 the **three core blocks** in the reference archite
 
 ## 2. Agnostic 6-Plane Architecture & GCP Solution Blueprint
 
-> *Visual references: See [`../../es/03-gobierno-datos-centralizado/assets/`](../../es/03-gobierno-datos-centralizado/assets/) (`arquitectura-agnostica-mdm.svg` and `arquitectura-solucion-gcp.svg`) while English SVG variants are prepared.*
+### Agnostic Reference Architecture (DAMA-DMBOK2 & MDM)
+
+<img src="./assets/mdm-agnostic-architecture.svg" alt="Agnostic Reference Architecture — Data Quality and MDM">
+
+### Reference Cloud Implementation (Google Cloud Platform)
+
+<img src="./assets/gcp-solution-architecture.svg" alt="GCP Solution Architecture — Data Quality and MDM">
+
 
 | Capability | Google Cloud (Primary Solution) | Azure Equivalent | AWS Equivalent |
 | :--- | :--- | :--- | :--- |

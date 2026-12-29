@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1080" width="1280" height="1080">
+  <defs>
+    <style>
+      .flow-center { stroke-dasharray: 8 5; animation: dashFlow 0.9s linear infinite; }
+      .flow-side { stroke-dasharray: 10 6; animation: dashFlow 1.2s linear infinite; }
+      @keyframes dashFlow { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    </style>
+    <marker id="g-arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#56517e" /></marker>
+    <marker id="g-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#226aa1" /></marker>
+    <marker id="g-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc901f" /></marker>
+    <marker id="g-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2d8145" /></marker>
+    <marker id="g-arr-db" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#15547f" /></marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="1080" fill="#ffffff" />
+
+  <!-- FLUJOS -->
+  <path d="M 630 225 L 630 272" fill="none" stroke="#56517e" stroke-width="3.2" class="flow-center" marker-end="url(#g-arr-p)" />
+  <path d="M 630 475 L 630 522" fill="none" stroke="#226aa1" stroke-width="3.2" class="flow-center" marker-end="url(#g-arr-b)" />
+  <path d="M 630 735 L 630 782" fill="none" stroke="#dc901f" stroke-width="3.2" class="flow-center" marker-end="url(#g-arr-a)" />
+
+  <!-- Gobierno GCP Izquierda -->
+  <path d="M 210 130 L 244 130" fill="none" stroke="#15547f" stroke-width="2.5" class="flow-side" marker-end="url(#g-arr-db)" />
+  <path d="M 210 375 L 244 375" fill="none" stroke="#15547f" stroke-width="2.5" class="flow-side" marker-end="url(#g-arr-db)" />
+  <path d="M 210 630 L 244 630" fill="none" stroke="#15547f" stroke-width="2.5" class="flow-side" marker-end="url(#g-arr-db)" />
+  <path d="M 210 905 L 244 905" fill="none" stroke="#15547f" stroke-width="2.5" class="flow-side" marker-end="url(#g-arr-db)" />
+
+  <!-- PoC Derecha -->
+  <path d="M 1010 375 L 1052 375" fill="none" stroke="#2d8145" stroke-width="2.6" class="flow-side" marker-end="url(#g-arr-g)" />
+  <path d="M 1010 630 L 1052 630" fill="none" stroke="#2d8145" stroke-width="2.6" class="flow-side" marker-end="url(#g-arr-g)" />
+  <path d="M 1010 905 L 1052 905" fill="none" stroke="#2d8145" stroke-width="2.6" class="flow-side" marker-end="url(#g-arr-g)" />
+
+  <!-- PANEL IZQUIERDO: GOBIERNO Y SEGURIDAD GCP -->
+  <rect x="20" y="30" width="190" height="1010" rx="14" fill="#eef5fc" stroke="#15547f" stroke-width="2" />
+  <path d="M 34 30 H 196 A 14 14 0 0 1 210 44 V 102 H 20 V 44 A 14 14 0 0 1 34 30 Z" fill="#15547f" />
+  <text x="115" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Governance &amp; Security</text>
+  <text x="115" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#dcebf7">Google Cloud (GCP)</text>
+
+  <rect x="34" y="130" width="162" height="115" rx="10" fill="#ffffff" stroke="#2571a6" stroke-width="1.5" />
+  <text x="115" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#14395a">Dataplex Catalog</text>
+  <text x="115" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">Corporate glossary,</text>
+  <text x="115" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">technical metadata,</text>
+  <text x="115" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">and automated lineage.</text>
+
+  <rect x="34" y="280" width="162" height="115" rx="10" fill="#ffffff" stroke="#2571a6" stroke-width="1.5" />
+  <text x="115" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#14395a">Sensitive Data (DLP)</text>
+  <text x="115" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">PII discovery,</text>
+  <text x="115" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">masking, and</text>
+  <text x="115" y="368" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">tokenization.</text>
+
+  <rect x="34" y="430" width="162" height="115" rx="10" fill="#ffffff" stroke="#2571a6" stroke-width="1.5" />
+  <text x="115" y="460" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#14395a">Cloud IAM &amp; KMS</text>
+  <text x="115" y="482" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">Least-privilege</text>
+  <text x="115" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">Zero Trust access</text>
+  <text x="115" y="518" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">and CMEK encryption.</text>
+
+  <rect x="34" y="580" width="162" height="115" rx="10" fill="#ffffff" stroke="#2571a6" stroke-width="1.5" />
+  <text x="115" y="610" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#14395a">Cloud Composer</text>
+  <text x="115" y="632" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">Airflow orchestration</text>
+  <text x="115" y="650" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">for Bronze, Silver,</text>
+  <text x="115" y="668" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">and Gold pipelines.</text>
+
+  <rect x="34" y="730" width="162" height="115" rx="10" fill="#ffffff" stroke="#2571a6" stroke-width="1.5" />
+  <text x="115" y="760" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#14395a">Cloud Monitoring</text>
+  <text x="115" y="782" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">SLA alerts (&lt;24h),</text>
+  <text x="115" y="800" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">Cloud Logs audit,</text>
+  <text x="115" y="818" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2c3e50">and FinOps control.</text>
+
+  <!-- CAPA 1: INGESTA Y BRONZE (MORADO) -->
+  <rect x="250" y="30" width="760" height="195" rx="14" fill="#EAE7FF" stroke="#56517e" stroke-width="2" />
+  <path d="M 264 30 H 996 A 14 14 0 0 1 1010 44 V 86 H 250 V 44 A 14 14 0 0 1 264 30 Z" fill="#76608a" />
+  <text x="274" y="55" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">1. Ingestion &amp; Bronze Zone — Google Cloud Storage + Dataflow</text>
+  <text x="274" y="75" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#f0ecf7">Serverless Batch / Streaming ingestion from Core, CRM &amp; Legacy</text>
+
+  <rect x="276" y="102" width="218" height="102" rx="12" fill="#d0cee2" stroke="#56517e" stroke-width="1.8" />
+  <text x="385" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#193f64">Pub/Sub &amp; Dataflow</text>
+  <text x="385" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#243447">Decoupled serverless</text>
+  <text x="385" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#243447">Apache Beam connectors.</text>
+
+  <rect x="521" y="102" width="218" height="102" rx="12" fill="#d0cee2" stroke="#56517e" stroke-width="1.8" />
+  <text x="630" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#193f64">Cloud Storage (GCS)</text>
+  <text x="630" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#243447">Immutable Landing Zone</text>
+  <text x="630" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#243447">(Parquet / CSV / JSON).</text>
+
+  <rect x="766" y="102" width="218" height="102" rx="12" fill="#d0cee2" stroke="#56517e" stroke-width="1.8" />
+  <text x="875" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#193f64">BigQuery Bronze</text>
+  <text x="875" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#243447">01_bronze_clientes_unificado</text>
+  <text x="875" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#243447">with Trust Score &amp; timestamp.</text>
+
+  <!-- CAPA 2: CALIDAD DE DATOS EN GCP (AZUL) -->
+  <rect x="250" y="280" width="760" height="195" rx="14" fill="#ecf7ff" stroke="#226aa1" stroke-width="2" />
+  <path d="M 264 280 H 996 A 14 14 0 0 1 1010 294 V 336 H 250 V 294 A 14 14 0 0 1 264 280 Z" fill="#2379b0" />
+  <text x="274" y="305" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">2. Automated Quality — Dataplex Auto Data Quality</text>
+  <text x="274" y="325" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#e6f4fd">Declarative YAML/SQL rules · Quality Gates · Quarantine routing in BigQuery</text>
+
+  <rect x="276" y="352" width="218" height="102" rx="12" fill="#D6ECFC" stroke="#23669B" stroke-width="1.8" />
+  <text x="385" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#14395a">Dataplex Auto DQ</text>
+  <text x="385" y="404" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1c3b57">Native validation of</text>
+  <text x="385" y="422" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1c3b57">all 6 DAMA dimensions.</text>
+
+  <rect x="521" y="352" width="218" height="102" rx="12" fill="#D6ECFC" stroke="#23669B" stroke-width="1.8" />
+  <text x="630" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#14395a">Quarantine Table</text>
+  <text x="630" y="404" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1c3b57">02_cuarentena_dq</text>
+  <text x="630" y="422" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1c3b57">Exact reason + SLA &lt; 24h.</text>
+
+  <rect x="766" y="352" width="218" height="102" rx="12" fill="#D6ECFC" stroke="#23669B" stroke-width="1.8" />
+  <text x="875" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#14395a">Valid Silver</text>
+  <text x="875" y="404" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1c3b57">02_silver_clientes_validos</text>
+  <text x="875" y="422" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1c3b57">Normalized &amp; cleansed.</text>
+
+  <!-- CAPA 3: MOTOR MDM EN GCP (AMBAR) -->
+  <rect x="250" y="530" width="760" height="205" rx="14" fill="#fff9eb" stroke="#dc901f" stroke-width="2" />
+  <path d="M 264 530 H 996 A 14 14 0 0 1 1010 544 V 586 H 250 V 544 A 14 14 0 0 1 264 530 Z" fill="#dd941d" />
+  <text x="274" y="555" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">3. MDM Engine (Silver) — BigQuery + Dataform / Dataproc</text>
+  <text x="274" y="575" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#fff6e5">Deterministic Match (SQL) + Probabilistic (PySpark/Python) + Survivorship Rules</text>
+
+  <rect x="276" y="604" width="218" height="110" rx="12" fill="#fff2cf" stroke="#d99423" stroke-width="1.8" />
+  <text x="385" y="634" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#633b0b">Dataform / SQL</text>
+  <text x="385" y="656" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5c3d12">Git-versioned transforms</text>
+  <text x="385" y="674" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5c3d12">and Exact Matching.</text>
+
+  <rect x="521" y="604" width="218" height="110" rx="12" fill="#fff2cf" stroke="#d99423" stroke-width="1.8" />
+  <text x="630" y="634" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#633b0b">Dataproc / Python</text>
+  <text x="630" y="656" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5c3d12">Probabilistic (Fuzzy)</text>
+  <text x="630" y="674" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5c3d12">matching &amp; Gray Zone.</text>
+
+  <rect x="766" y="604" width="218" height="110" rx="12" fill="#fff2cf" stroke="#d99423" stroke-width="1.8" />
+  <text x="875" y="634" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#633b0b">Survivorship Engine</text>
+  <text x="875" y="656" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5c3d12">Prioritized by Trust Score</text>
+  <text x="875" y="674" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5c3d12">and most recent date.</text>
+
+  <!-- CAPA 4: GOLD Y CONSUMO EN GCP (VERDE) -->
+  <rect x="250" y="790" width="760" height="250" rx="14" fill="#effaf0" stroke="#32884c" stroke-width="2" />
+  <path d="M 264 790 H 996 A 14 14 0 0 1 1010 804 V 846 H 250 V 804 A 14 14 0 0 1 264 790 Z" fill="#39914f" />
+  <text x="274" y="815" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">4. Gold Zone &amp; Consumption — BigQuery + Looker + Apigee/Vertex AI</text>
+  <text x="274" y="835" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#e5f6e7">Partitioned/clustered tables · Live scorecards · APIs &amp; AI Models</text>
+
+  <rect x="276" y="868" width="218" height="148" rx="12" fill="#e5f6e7" stroke="#339454" stroke-width="1.8" />
+  <text x="385" y="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1d5330">BigQuery Gold</text>
+  <text x="385" y="924" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">03_gold_clientes_golden</text>
+  <text x="385" y="944" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">03_gold_clientes_xref</text>
+  <text x="385" y="964" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">03_gold_dq_scorecard</text>
+  <text x="385" y="990" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d5330">Masked PII</text>
+
+  <rect x="521" y="868" width="218" height="148" rx="12" fill="#e5f6e7" stroke="#339454" stroke-width="1.8" />
+  <text x="630" y="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1d5330">Looker / Looker Studio</text>
+  <text x="630" y="924" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">Executive Quality</text>
+  <text x="630" y="944" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">scorecard by system &amp;</text>
+  <text x="630" y="964" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">Quarantine monitoring</text>
+  <text x="630" y="990" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d5330">KPIs C-Level</text>
+
+  <rect x="766" y="868" width="218" height="148" rx="12" fill="#e5f6e7" stroke="#339454" stroke-width="1.8" />
+  <text x="875" y="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1d5330">Apigee &amp; Vertex AI</text>
+  <text x="875" y="924" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">Golden Record APIs</text>
+  <text x="875" y="944" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">and certified features</text>
+  <text x="875" y="964" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">for Corporate AI</text>
+  <text x="875" y="990" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d5330">Zero Bias</text>
+
+  <!-- PANEL DERECHO: EQUIVALENCIA PoC $0 USD -->
+  <rect x="1060" y="280" width="200" height="760" rx="14" fill="#effaf0" stroke="#2d8145" stroke-width="2" stroke-dasharray="6 4" />
+  <path d="M 1074 280 H 1246 A 14 14 0 0 1 1260 294 V 350 H 1060 V 294 A 14 14 0 0 1 1074 280 Z" fill="#2d8145" />
+  <text x="1160" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Executable PoC</text>
+  <text x="1160" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#e5f6e7">Cost: $0 USD</text>
+
+  <rect x="1076" y="372" width="168" height="120" rx="10" fill="#ffffff" stroke="#339454" stroke-width="1.5" />
+  <text x="1160" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1d5330">BigQuery Sandbox</text>
+  <text x="1160" y="424" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">10 GB + 1 TB/mes</text>
+  <text x="1160" y="442" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">always free tier</text>
+  <text x="1160" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d5330">No credit card</text>
+
+  <rect x="1076" y="570" width="168" height="120" rx="10" fill="#ffffff" stroke="#339454" stroke-width="1.5" />
+  <text x="1160" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1d5330">Python / Colab</text>
+  <text x="1160" y="622" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">run_mdm_pipeline.py</text>
+  <text x="1160" y="640" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">Quality Gates + Fuzzy</text>
+  <text x="1160" y="660" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d5330">100% reproducible</text>
+
+  <rect x="1076" y="845" width="168" height="120" rx="10" fill="#ffffff" stroke="#339454" stroke-width="1.5" />
+  <text x="1160" y="875" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1d5330">Looker Studio</text>
+  <text x="1160" y="897" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">Native connection to</text>
+  <text x="1160" y="915" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#214e31">BigQuery Sandbox</text>
+  <text x="1160" y="935" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1d5330">Free Scorecard</text>
+</svg>

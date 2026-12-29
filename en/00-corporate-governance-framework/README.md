@@ -17,7 +17,7 @@ This framework operationalizes governance as a business enabler. Its purpose is 
 
 ## 2. Governance Structure and Decision-Making
 
-<img src="../../es/00-marco-gobierno-corporativo/modelo-operativo-gobierno-datos.svg" alt="Data Governance Operating Model and Escalation Flow">
+<img src="./data-governance-operating-model.svg" alt="Data Governance Operating Model and Escalation Flow">
 
 Governance requires real authority to arbitrate conflicts between areas (for example, when Commercial and Finance define the concept of "Active Customer" differently). The structure is divided into three levels:
 
