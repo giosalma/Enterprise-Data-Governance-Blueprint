@@ -17,8 +17,8 @@ Las organizaciones modernas enfrentan arquitecturas fragmentadas, silos transacc
 | **00. Transversal** | [Marco de Gobierno Corporativo (Políticas, Comités, RACI y Zero Trust)](./00-marco-gobierno-corporativo/README.md) | ✅ Publicado |
 | **01. Capa 1** | Sistemas Core y Contratos de Datos (Silos Originales e Interoperabilidad) | ⏳ Próximo |
 | **02. Capa 2** | Integración y Procesamiento de Datos (Data Fabric) | ⏳ Próximo |
-| **03. Capa 3** | [Gobierno de Datos Centralizado (DAMA-DMBOK)](./03-gobierno-datos-centralizado/README.md) | ✅ MDM, Calidad y PoC / ⏳ Catálogo y Linaje |
-| └─ **3.1** | Catálogo de Datos y Linaje | ⏳ Próximo |
+| **03. Capa 3** | [Gobierno de Datos Centralizado (DAMA-DMBOK)](./03-gobierno-datos-centralizado/README.md) | ✅ Publicado (Catálogo, MDM, Calidad y PoC) |
+| └─ **3.1** | [Catálogo de Datos y Linaje](./03-gobierno-datos-centralizado/01-catalogo-y-linaje/README.md) | ✅ Publicado |
 | └─ **3.2** | [Repositorio de Datos Maestros – MDM](./03-gobierno-datos-centralizado/02-mdm-datos-maestros/README.md) | ✅ Publicado |
 | └─ **3.3** | [Motor de Calidad y Limpieza de Datos](./03-gobierno-datos-centralizado/03-calidad-y-limpieza/README.md) | ✅ Publicado |
 | └─ **PoC** | [PoC Ejecutable Calidad + MDM (Python + BigQuery Sandbox)](./03-gobierno-datos-centralizado/poc-calidad-mdm/README_POC.md) | ✅ Publicado |

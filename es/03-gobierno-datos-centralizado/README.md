@@ -10,7 +10,7 @@ Esta carpeta replica 1 a 1 los **tres bloques** definidos en el diagrama maestro
 
 | Bloque en el Diagrama | Submódulo | Estado |
 | :--- | :--- | :--- |
-| **3.1 Catálogo de Datos y Linaje** | `01-catalogo-y-linaje/` | ⏳ Próximo |
+| **3.1 Catálogo de Datos y Linaje** | [`01-catalogo-y-linaje/`](./01-catalogo-y-linaje/README.md) | ✅ Publicado |
 | **3.2 Repositorio de Datos Maestros — MDM** | [`02-mdm-datos-maestros/`](./02-mdm-datos-maestros/README.md) | ✅ Publicado |
 | **3.3 Motor de Calidad y Limpieza de Datos** | [`03-calidad-y-limpieza/`](./03-calidad-y-limpieza/README.md) | ✅ Publicado |
 | **PoC Integrada Ejecutable (USD 0)** | [`poc-calidad-mdm/`](./poc-calidad-mdm/README_POC.md) | ✅ Publicado |
